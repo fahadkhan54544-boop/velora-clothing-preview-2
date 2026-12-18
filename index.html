@@ -110,28 +110,7 @@ section{padding:48px 14px 6px}.grid{grid-template-columns:repeat(2,1fr);gap:12px
 <div class="toast" id="toast" role="status"></div>
 <script>
 const U=id=>"https://images.unsplash.com/photo-"+id+"?auto=format&w=900&q=80";
-const products=[
-[1,"Lehnga","Noor Bridal Lehnga",48500,"1746372283841-5e6a3e0f6f0f","Gold embroidery with rich maroon tones."],
-[2,"Lehnga","Gulbahar Festive Lehnga",38900,"1610030469983-98e550d6193c","Bright festive colour with detailed border."],
-[3,"Lehnga","Zeenat Walima Lehnga",52500,"1583931931079-89c7a7d8b5b2","Soft pastel shimmer for walima evenings."],
-[4,"Lehnga","Mehndi Emerald Lehnga",34200,"1594736797933-d0501ba2fe65","Emerald and gold mehndi look."],
-[5,"Lehnga","Shahi Crimson Lehnga",61000,"1587271407850-8d438ca9fdf2","Statement crimson with traditional work."],
-[6,"Saree","Noor Silk Saree",28900,"1727430228383-2b9b4b8b1b0e","Classic silk drape with gold zari."],
-[7,"Saree","Chandni Chiffon Saree",22400,"1610189844806-8d9b2d2f4b6e","Light chiffon with delicate shine."],
-[8,"Saree","Gulnaar Banarsi Saree",36700,"1609357605129-26f69add5d6e","Banarsi weave with rich pallu."],
-[9,"Saree","Sunehri Net Saree",19800,"1617627143750-d86bc21e42bb","Golden net for evening events."],
-[10,"Saree","Afsana Satin Saree",25600,"1622122201714-77da0ca8e5d2","Smooth satin with elegant fall."],
-[11,"Maxi","Noor Evening Maxi",21900,"1515372039744-b8f02a3ae446","Flowing full-length evening maxi."],
-[12,"Maxi","Bahara Floral Maxi",16400,"1595777457583-95e059d581b8","Soft floral print, breezy silhouette."],
-[13,"Maxi","Sitara Sequin Maxi",29800,"1566174053879-31528523f8ae","Sequin sparkle for formal nights."],
-[14,"Maxi","Dilnasheen Velvet Maxi",33500,"1572804013309-59a88b7e92f1","Velvet warmth with gold accents."],
-[15,"Maxi","Parizaad Chiffon Maxi",18700,"1496747611176-843222e1e57c","Layered chiffon with graceful movement."],
-[16,"Party Wear","Noor Glam Gown",42900,"1509631179647-0177331693ae","Red-carpet glamour in black and gold."],
-[17,"Party Wear","Jashn Sequin Dress",31600,"1539109136881-3be0616acf4b","All-over sequins for celebrations."],
-[18,"Party Wear","Mehfil Cocktail Dress",24300,"1490481651871-ab68de25d43d","Chic party silhouette, easy to style."],
-[19,"Party Wear","Roshni Evening Dress",35800,"1483985988355-763728e1935b","Elegant evening dress with shine."],
-[20,"Party Wear","Zaraafat Party Ensemble",27400,"1524504388940-b1c1722653e1","Festive ensemble with statement finish."]
-].map(a=>({id:a[0],cat:a[1],name:a[2],price:a[3],img:U(a[4]),desc:a[5]}));
+const products=[[1,"Lehnga","Noor-e-Zar Lehnga",24500,"1746372283841-dbb3838f9935","Black base with antique gold embroidery for festive evenings."],[2,"Lehnga","Gulnaar Bridal Lehnga",38500,"1759906760638-eeffcb471e53","Deep festive red and gold bridal-inspired lehnga."],[3,"Lehnga","Chandni Ivory Lehnga",27900,"1601432093209-8af1fd74b054","Soft ivory lehnga with pearl and gold detailing."],[4,"Lehnga","Mehrbano Maroon Lehnga",26400,"1767955694884-d4bf352c23c2","Rich maroon lehnga with traditional gold motifs."],[5,"Lehnga","Sunehri Blush Lehnga",22900,"1794893552686-6dcb717f20df","Bright celebratory lehnga with golden shimmer."],[6,"Saree","Zarnab Gold Saree",18900,"1727430228383-aa1fb59db8bf","Gold-bordered saree with classic festive drape."],[7,"Saree","Anaya Emerald Saree",17400,"1679006831648-7c9ea12e5807","Emerald drape with refined gold accents."],[8,"Saree","Roshni Rose Saree",15900,"1597983073493-88cd35cf93b0","Rose-toned saree with delicate festive shine."],[9,"Saree","Dilara Festive Saree",19900,"1769275061202-cf3ef67d7279","Colourful festive saree with traditional pattern."],[10,"Saree","Mahnoor Crimson Saree",21500,"1610030469983-98e550d6193c","Crimson saree with luminous gold border."],[11,"Maxi","Aurelia Flowing Maxi",12400,"1515372039744-b8f02a3ae446","Soft flowing maxi for graceful evenings."],[12,"Maxi","Serena Teal Maxi",14900,"1609357605129-26f69add5d6e","Teal maxi with elegant full-length fall."],[13,"Maxi","Layla Chiffon Maxi",11800,"1572804013309-59a88b7e92f1","Light chiffon maxi with romantic movement."],[14,"Maxi","Noor Floral Maxi",13200,"1496747611176-843222e1e57c","Romantic floral maxi with soft volume."],[15,"Maxi","Zoya Blush Maxi",10900,"1581044777550-4cfa60707c03","Fresh blush maxi for daytime celebrations."],[16,"Party Wear","Scarlet Muse Gown",16900,"1509631179647-0177331693ae","Statement red gown for glamorous party nights."],[17,"Party Wear","Amethyst Glow Dress",18400,"1515372039744-b8f02a3ae446","Purple-toned party dress with flowing skirt."],[18,"Party Wear","Velvet Noir Dress",17900,"1572804013309-59a88b7e92f1","Dark elegant dress with velvet-inspired finish."],[19,"Party Wear","Champagne Sequin Dress",15800,"1496747611176-843222e1e57c","Soft champagne dress with festive sparkle."],[20,"Party Wear","Midnight Sequin Dress",19400,"1490481651871-ab68de25d43d","Deep evening dress with sequin-inspired shine."]].map(a=>({id:a[0],cat:a[1],name:a[2],price:a[3],img:U(a[4]),desc:a[5]}));
 const slides=[
 {eyebrow:"The Festive Edit",script:"Lehnga Collection",title:"Full-length elegance, shown in full.",text:"Black and gold occasion wear with every dress shown complete — no cropped heads, no cut hems.",img:products[0].img,cat:"Lehnga"},
 {eyebrow:"Timeless Drape",script:"Saree Collection",title:"Silk, chiffon and gold zari.",text:"Five sample sarees, each photograph shown complete from shoulder to hem.",img:products[5].img,cat:"Saree"},
